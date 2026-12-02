@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "vidnoiseremover-agent-skill",
+  "scenario": "Fixing Lip-Sync & Clipping on Dual-System Screen-Recorded Tutorial",
+  "tool": "https://vidnoiseremover.com/remove-background-noise-from-video",
+  "methodology": "https://vidnoiseremover.com/methodology",
+  "input": {
+    "source": "obs-tutorial-vfr.mp4",
+    "issues": [
+      "pc-gpu-coil-whine",
+      "vfr-timestamps"
+    ],
+    "fix": "extract-48khz-clean-remux-preserve-pts"
+  },
+  "expectedQaOutcome": {
+    "zeroDriftAt30Min": true,
+    "cleanSilenceFloor": "-56 dBFS"
+  }
+}

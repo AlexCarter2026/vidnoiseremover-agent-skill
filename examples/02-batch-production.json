@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "vidnoiseremover-agent-skill",
+  "scenario": "Classroom / Conference Lecture Series (12 MP4s with Projector Fan Hum)",
+  "tool": "https://vidnoiseremover.com/remove-background-noise-from-video",
+  "methodology": "https://vidnoiseremover.com/methodology",
+  "input": {
+    "directory": "./lectures",
+    "noise": "stationary-hvac-projector-fan",
+    "targetLufs": -14,
+    "remux": "lossless-video-copy"
+  },
+  "expectedQaOutcome": {
+    "batchSpeedup": "20x vs full re-encode",
+    "uniformDialogueLevel": true
+  }
+}

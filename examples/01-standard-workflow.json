@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.1.0",
+  "skill": "vidnoiseremover-agent-skill",
+  "scenario": "Outdoor 4K iPhone Vlog Wind & Traffic Cleanup (Zero Video Re-Encode)",
+  "tool": "https://vidnoiseremover.com/remove-background-noise-from-video",
+  "methodology": "https://vidnoiseremover.com/methodology",
+  "input": {
+    "source": "vlog-4k-hdr.mov",
+    "noise": [
+      "wind-gusts",
+      "street-traffic"
+    ],
+    "videoPolicy": "copy-lossless",
+    "audioOut": "aac-256k-48khz"
+  },
+  "expectedQaOutcome": {
+    "hdrMetadataPreserved": true,
+    "lipSyncOffsetMs": "<= 10",
+    "videoQualityLoss": "0%"
+  }
+}
